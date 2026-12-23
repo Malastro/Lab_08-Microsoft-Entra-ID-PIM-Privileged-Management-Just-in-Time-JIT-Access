@@ -1,5 +1,12 @@
 # Lab 08 — Microsoft Entra ID PIM: Privileged Identity Management & Just-In-Time Access
 
+## Resumen
+
+- **Problema:** Las cuentas con permisos de administrador permanentes aumentan el riesgo.
+- **Solución:** Microsoft Entra PIM con MFA, justificación, aprobación y un máximo de una hora.
+- **Resultado:** Dos usuarios activaron el rol tras la aprobación y lo perdieron automáticamente al caducar.
+- **Límites:** Entorno de laboratorio y un solo rol, Helpdesk Administrator. No se probó el rechazo de una solicitud.
+
 ## 1. Descripción del proyecto
 
 **Referencia: La que se avecina — Temporada 2, episodio 11: «Un datáfono, un suicida y un presidente en las últimas».**
